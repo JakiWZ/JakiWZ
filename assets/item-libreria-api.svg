@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="96" viewBox="0 0 290 96" role="img" aria-label="LIBRERIA-API: Archive of tomes — Java · Spring Boot">
+<style>text{font-family:"Press Start 2P",ui-monospace,Menlo,monospace}@keyframes h{50%{opacity:.45}}.h{animation:h 2.4s ease-in-out infinite}</style>
+<rect x="1.5" y="1.5" width="287" height="93" rx="6" fill="#10131c" stroke="#ffd166" stroke-width="3"/>
+<rect x="8" y="8" width="274" height="80" rx="3" fill="#1b2030" stroke="#3a3f55" stroke-width="2"/>
+<rect x="20" y="24" width="48" height="48" fill="#E76F00"/><rect class="h" x="20" y="24" width="48" height="48" fill="none" stroke="#ffd166" stroke-width="2"/>
+<rect x="28" y="32" width="12" height="12" fill="#fff" opacity=".35"/>
+<text x="82" y="38" font-size="12" fill="#e6edf3">LIBRERIA-API</text>
+<text x="82" y="57" font-size="9" fill="#8b949e">Archive of tomes</text>
+<text x="82" y="75" font-size="9" fill="#ffd166">Java · Spring Boot</text>
+</svg>
