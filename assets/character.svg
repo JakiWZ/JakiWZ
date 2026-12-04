@@ -45,11 +45,11 @@ text{font-family:"Press Start 2P",ui-monospace,Menlo,monospace}
 <!-- inventory -->
 <text x="300" y="300" class="h">INVENTORY</text>
 <g font-size="11">
-<g><rect x="300" y="316" width="180" height="56" fill="#1b2030" stroke="#3a3f55" stroke-width="2"/><text x="312" y="340" class="t">FOXNOTE</text><text x="312" y="360" class="s">Tome of notes +1</text></g>
-<g><rect x="492" y="316" width="180" height="56" fill="#1b2030" stroke="#3a3f55" stroke-width="2"/><text x="504" y="340" class="t">BREWSHOP</text><text x="504" y="360" class="s">Potion brewer</text></g>
-<g><rect x="684" y="316" width="180" height="56" fill="#1b2030" stroke="#3a3f55" stroke-width="2"/><text x="696" y="340" class="t">MACSWEEP</text><text x="696" y="360" class="s">Broom of cleansing</text></g>
-<g><rect x="300" y="384" width="180" height="56" fill="#1b2030" stroke="#3a3f55" stroke-width="2"/><text x="312" y="408" class="t">EVENTER</text><text x="312" y="428" class="s">Oracle calendar</text></g>
-<g><rect x="492" y="384" width="180" height="56" fill="#1b2030" stroke="#3a3f55" stroke-width="2"/><text x="504" y="408" class="t">WAVESIGHT</text><text x="504" y="428" class="s">Radar of signals</text></g>
-<g><rect x="684" y="384" width="180" height="56" fill="#1b2030" stroke="#3a3f55" stroke-width="2"/><text x="696" y="408" class="t">DEVOPS-DASH</text><text x="696" y="428" class="s">Scroll of insight</text></g>
+<g><rect x="300" y="316" width="180" height="56" fill="#1b2030" stroke="#3a3f55" stroke-width="2"/><text x="312" y="340" class="t">AETHER</text><text x="312" y="360" class="s">Colony command post</text></g>
+<g><rect x="492" y="316" width="180" height="56" fill="#1b2030" stroke="#3a3f55" stroke-width="2"/><text x="504" y="340" class="t">SNEAKERSTORE</text><text x="504" y="360" class="s">Merchant&apos;s ledger</text></g>
+<g><rect x="684" y="316" width="180" height="56" fill="#1b2030" stroke="#3a3f55" stroke-width="2"/><text x="696" y="340" class="t">FINDME</text><text x="696" y="360" class="s">Amulet of finding</text></g>
+<g><rect x="300" y="384" width="180" height="56" fill="#1b2030" stroke="#3a3f55" stroke-width="2"/><text x="312" y="408" class="t">LIBRERIA-API</text><text x="312" y="428" class="s">Archive of tomes</text></g>
+<g><rect x="492" y="384" width="180" height="56" fill="#1b2030" stroke="#3a3f55" stroke-width="2"/><text x="504" y="408" class="t">GAMESTOP</text><text x="504" y="428" class="s">Catalog of games</text></g>
+<g><rect x="684" y="384" width="180" height="56" fill="#1b2030" stroke="#3a3f55" stroke-width="2"/><text x="696" y="408" class="t">JAVAPROJECT</text><text x="696" y="428" class="s">Arcade cartridges</text></g>
 </g>
 </svg>
